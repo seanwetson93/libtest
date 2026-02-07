@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AUGB • Електронна бібліотека</title>
+  <meta name="description" content="Електронна бібліотека AUGB: твори у публічному надбанні та матеріали для приватного перегляду." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="wrap header__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">A</div>
+        <div class="brand__text">
+          <div class="brand__title">AUGB Library</div>
+          <div class="brand__subtitle">Електронна бібліотека • Public domain</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav__link" href="#catalog">Каталог</a>
+        <a class="nav__link" href="#about">Про проєкт</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero__box">
+        <h1 class="hero__title">Електронна бібліотека з легальним доступом</h1>
+        <p class="hero__lead">
+          Тут публікуються <strong>твори у публічному надбанні</strong> (авторські права закінчились).
+          Для інших матеріалів — тільки приватні формати доступу.
+        </p>
+
+        <div class="controls">
+          <label class="control">
+            <span class="control__label">Пошук по каталогу</span>
+            <input id="searchInput" class="control__input" type="search" placeholder="Автор, назва, рік, тег…" />
+          </label>
+
+          <label class="control">
+            <span class="control__label">Швидкий перехід до розділу</span>
+            <select id="jumpSelect" class="control__select">
+              <option value="">— Обрати розділ —</option>
+              <!-- заповнюється JS -->
+            </select>
+          </label>
+        </div>
+
+        <p class="hint">
+          Порада: щоб додати книгу, встав <code>&lt;iframe&gt;</code> embed-код у потрібну картку нижче.
+        </p>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="section__head">
+        <h2 class="section__title">Каталог (15 розділів)</h2>
+        <div class="section__meta">
+          <span id="resultCount" class="pill">Книг: —</span>
+          <button id="expandAllBtn" class="btn btn--ghost" type="button">Розгорнути все</button>
+          <button id="collapseAllBtn" class="btn btn--ghost" type="button">Згорнути все</button>
+        </div>
+      </div>
+
+      <!-- 15 РОЗДІЛІВ: можна перейменувати під твою структуру -->
+      <div id="sections" class="sections">
+
+        <!-- 1 -->
+        <details class="cat" data-category="Українська класика" open>
+          <summary class="cat__summary">
+            <span class="cat__title">1) Українська класика</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid">
+            <!-- CARD TEMPLATE -->
+            <article class="card book" data-title="Кобзар" data-author="Тарас Шевченко" data-year="1840" data-tags="поезія,класика,ukr">
+              <div class="card__top">
+                <div>
+                  <h3 class="card__title">Кобзар</h3>
+                  <p class="card__meta">Тарас Шевченко • 1840 • Public domain</p>
+                </div>
+                <span class="badge">PDF→Flipbook</span>
+              </div>
+
+              <p class="card__desc">Опис (1–2 речення). Додай теги для пошуку.</p>
+
+              <div class="embed">
+               <iframe allowfullscreen="allowfullscreen" allow="clipboard-write" scrolling="no" class="fp-iframe" src="https://heyzine.com/flip-book/1bc8b0fa3a.html" style="border: 1px solid lightgray; width: 100%; height: 341px;"></iframe>
+                -->
+                <div class="embed__placeholder">
+                  Встав embed-код (iframe) сюди
+                </div>
+              </div>
+
+              <div class="card__tags">
+                <span class="tag">поезія</span>
+                <span class="tag">класика</span>
+                <span class="tag">ukr</span>
+              </div>
+            </article>
+
+            <article class="card book" data-title="Лісова пісня" data-author="Леся Українка" data-year="1911" data-tags="драма,класика,ukr">
+              <div class="card__top">
+                <div>
+                  <h3 class="card__title">Лісова пісня</h3>
+                  <p class="card__meta">Леся Українка • 1911 • Public domain</p>
+                </div>
+                <span class="badge badge--outline">Додай flipbook</span>
+              </div>
+
+              <p class="card__desc">Опис твору.</p>
+
+              <div class="embed">
+                <div class="embed__placeholder">Встав embed-код (iframe) сюди</div>
+              </div>
+
+              <div class="card__tags">
+                <span class="tag">драма</span>
+                <span class="tag">класика</span>
+                <span class="tag">ukr</span>
+              </div>
+            </article>
+          </div>
+        </details>
+
+        <!-- 2 -->
+        <details class="cat" data-category="Світова класика">
+          <summary class="cat__summary">
+            <span class="cat__title">2) Світова класика</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid">
+            <article class="card book" data-title="Thus Spoke Zarathustra" data-author="Friedrich Nietzsche" data-year="1892" data-tags="philosophy,classic,de">
+              <div class="card__top">
+                <div>
+                  <h3 class="card__title">Thus Spoke Zarathustra</h3>
+                  <p class="card__meta">F. Nietzsche • 1892 • Public domain</p>
+                </div>
+                <span class="badge badge--outline">Додай flipbook</span>
+              </div>
+              <p class="card__desc">Опис.</p>
+              <div class="embed"><div class="embed__placeholder">Встав embed-код (iframe) сюди</div></div>
+              <div class="card__tags"><span class="tag">philosophy</span><span class="tag">classic</span></div>
+            </article>
+          </div>
+        </details>
+
+        <!-- 3 -->
+        <details class="cat" data-category="Історія">
+          <summary class="cat__summary">
+            <span class="cat__title">3) Історія</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 4 -->
+        <details class="cat" data-category="Філософія">
+          <summary class="cat__summary">
+            <span class="cat__title">4) Філософія</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 5 -->
+        <details class="cat" data-category="Релігія та духовність">
+          <summary class="cat__summary">
+            <span class="cat__title">5) Релігія та духовність</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 6 -->
+        <details class="cat" data-category="Поезія">
+          <summary class="cat__summary">
+            <span class="cat__title">6) Поезія</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 7 -->
+        <details class="cat" data-category="Драма та театр">
+          <summary class="cat__summary">
+            <span class="cat__title">7) Драма та театр</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 8 -->
+        <details class="cat" data-category="Кіно та медіа">
+          <summary class="cat__summary">
+            <span class="cat__title">8) Кіно та медіа</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 9 -->
+        <details class="cat" data-category="Мистецтво та дизайн">
+          <summary class="cat__summary">
+            <span class="cat__title">9) Мистецтво та дизайн</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 10 -->
+        <details class="cat" data-category="Культура та етнографія">
+          <summary class="cat__summary">
+            <span class="cat__title">10) Культура та етнографія</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 11 -->
+        <details class="cat" data-category="Мови та словники">
+          <summary class="cat__summary">
+            <span class="cat__title">11) Мови та словники</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 12 -->
+        <details class="cat" data-category="Освіта та методики">
+          <summary class="cat__summary">
+            <span class="cat__title">12) Освіта та методики</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 13 -->
+        <details class="cat" data-category="Наука та популяризація">
+          <summary class="cat__summary">
+            <span class="cat__title">13) Наука та популяризація</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 14 -->
+        <details class="cat" data-category="Дитяча література">
+          <summary class="cat__summary">
+            <span class="cat__title">14) Дитяча література</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+        <!-- 15 -->
+        <details class="cat" data-category="Архів та спецпроєкти">
+          <summary class="cat__summary">
+            <span class="cat__title">15) Архів та спецпроєкти</span>
+            <span class="cat__count" data-count>0</span>
+          </summary>
+          <div class="cat__body grid"></div>
+        </details>
+
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="about">
+        <h2 class="section__title">Про проєкт</h2>
+        <p class="about__text">
+          Цей сайт публікує лише матеріали, що перебувають у <strong>публічному надбанні</strong> або поширюються з дозволу правовласників.
+          Якщо ви вважаєте, що якийсь матеріал розміщено помилково — напишіть, і він буде прибраний.
+        </p>
+
+        <div class="about__grid">
+          <div class="note">
+            <h3 class="note__title">Легальність</h3>
+            <p class="note__text">
+              Формат flipbook не робить твір “безкоштовним” юридично — важливий статус прав.
+              Тому відкрито публікуємо лише те, що можна.
+            </p>
+          </div>
+          <div class="note">
+            <h3 class="note__title">Контакт</h3>
+            <p class="note__text">
+              Додай тут email або форму. Напр.: <span class="mono">library@yourdomain</span>
+            </p>
+          </div>
+          <div class="note">
+            <h3 class="note__title">Підтримка</h3>
+            <p class="note__text">
+              За бажанням можна додати посилання на донати/Patreon/BuyMeACoffee (це не обовʼязково).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <span>© <span id="yearNow"></span> AUGB Library</span>
+        <span class="footer__sep">•</span>
+        <span class="footer__small">Мінімалістичний дизайн з українським мотивом</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
